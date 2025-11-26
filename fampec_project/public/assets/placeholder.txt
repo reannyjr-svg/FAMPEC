@@ -1,0 +1,1 @@
+Substitua esta pasta com as suas imagens (logo.png, gallery/*.jpg).

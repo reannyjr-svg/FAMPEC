@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FAMPEC — Agricultura Sustentável</title>
+  <meta name="description" content="FAMPEC - Agricultura familiar, produção sustentável e serviços agrícolas." />
+  <meta property="og:title" content="FAMPEC - Agricultura Sustentável" />
+  <meta property="og:description" content="Produção agrícola, assistência técnica e comércio local." />
+  <meta property="og:image" content="/assets/logo.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-50 text-gray-800 leading-relaxed">
+  <header class="bg-green-800 text-white">
+    <div class="container mx-auto flex items-center justify-between p-4">
+      <div class="flex items-center gap-3">
+        <img src="/assets/logo.png" alt="FAMPEC logo" class="w-12 h-12 rounded" />
+        <div>
+          <h1 class="text-xl font-semibold">FAMPEC</h1>
+          <p class="text-sm">Agricultura Sustentável & Comunidade</p>
+        </div>
+      </div>
+      <nav class="hidden md:flex gap-6">
+        <a href="#home" class="hover:underline">Home</a>
+        <a href="#about" class="hover:underline">Sobre</a>
+        <a href="#services" class="hover:underline">Serviços</a>
+        <a href="#gallery" class="hover:underline">Galeria</a>
+        <a href="#contact" class="hover:underline">Contato</a>
+      </nav>
+      <button id="menuBtn" class="md:hidden">☰</button>
+    </div>
+  </header>
+
+  <main id="home" class="container mx-auto p-6">
+    <section class="grid md:grid-cols-2 gap-6 items-center">
+      <div>
+        <h2 class="text-4xl font-bold mb-4">Cultivando o futuro com FAMPEC</h2>
+        <p class="mb-4">Produção agrícola sustentável, assistência técnica para agricultores locais e venda direta da quinta para a comunidade.</p>
+        <a href="#contact" class="inline-block bg-green-700 text-white px-4 py-2 rounded">Contacte-nos</a>
+      </div>
+      <div>
+        <img src="/assets/gallery/field.jpg" alt="Campo agrícola" class="w-full rounded shadow" />
+      </div>
+    </section>
+
+    <section id="about" class="mt-12 bg-white p-6 rounded shadow">
+      <h3 class="text-2xl font-semibold mb-3">Sobre a FAMPEC</h3>
+      <p>FAMPEC é uma iniciativa de agricultura familiar focada em práticas regenerativas, aumento da produtividade e apoio técnico aos pequenos produtores.</p>
+    </section>
+
+    <section id="services" class="mt-8 grid md:grid-cols-3 gap-6">
+      <div class="p-4 bg-white rounded shadow">
+        <h4 class="font-semibold">Assistência Técnica</h4>
+        <p class="text-sm">Diagnóstico de solo, boas práticas e planeamento de culturas.</p>
+      </div>
+      <div class="p-4 bg-white rounded shadow">
+        <h4 class="font-semibold">Venda Direta</h4>
+        <p class="text-sm">Comercialização dos produtos locais diretamente aos consumidores.</p>
+      </div>
+      <div class="p-4 bg-white rounded shadow">
+        <h4 class="font-semibold">Treinamentos</h4>
+        <p class="text-sm">Workshops sobre técnicas sustentáveis e gestão agrícola.</p>
+      </div>
+    </section>
+
+    <section id="gallery" class="mt-8">
+      <h3 class="text-2xl font-semibold mb-4">Galeria</h3>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <img src="/assets/gallery/img1.jpg" alt="plantação 1" class="rounded shadow" />
+        <img src="/assets/gallery/img2.jpg" alt="plantação 2" class="rounded shadow" />
+        <img src="/assets/gallery/img3.jpg" alt="colheita" class="rounded shadow" />
+        <img src="/assets/gallery/img4.jpg" alt="produtos" class="rounded shadow" />
+      </div>
+    </section>
+
+    <section id="contact" class="mt-8 bg-white p-6 rounded shadow">
+      <h3 class="text-2xl font-semibold mb-3">Contato</h3>
+      <form id="contactForm" class="grid gap-3 max-w-lg">
+        <input type="text" id="name" name="name" placeholder="Nome" required class="p-2 border rounded" />
+        <input type="email" id="email" name="email" placeholder="Email" required class="p-2 border rounded" />
+        <input type="text" id="phone" name="phone" placeholder="Telefone (opcional)" class="p-2 border rounded" />
+        <textarea id="message" name="message" placeholder="Mensagem" required class="p-2 border rounded"></textarea>
+        <button type="submit" class="bg-green-700 text-white px-4 py-2 rounded">Enviar Mensagem</button>
+        <p id="formStatus" class="text-sm"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="bg-gray-200 text-gray-700 mt-10 p-6">
+    <div class="container mx-auto text-center">
+      <p>&copy; <span id="year"></span> FAMPEC — Todos os direitos reservados</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
